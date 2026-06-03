@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+
+
+main{
+    font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol";
+    padding-top: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    width: 75%;
+    background: 
+    radial-gradient(circle at top left,
+    #7a144f 0%, 
+    #4a0d5e 25%,
+    #1d0d5a 50%,
+    #05030f 100%
+    );
+}
+
+
+.d1{
+   width: 7px;
+   border-radius: 50%;
+   height: 7px;
+   background-color: grey;
+   position: absolute;
+   top: 20px;
+   left: 210px;
+}
+
+.d2{
+   width: 7px;
+   border-radius: 50%;
+   height: 7px;
+   background-color: grey;
+   position: absolute;
+   top: 20px;
+   right: 210px;
+}
+
+.d3{
+    width: 7px;
+   border-radius: 50%;
+   height: 7px;
+   background-color: grey;
+   position: absolute;
+   left: 210px;
+   bottom: 180px;
+
+
+}
+
+.d4{
+   width: 7px;
+   border-radius: 50%;
+   height: 7px;
+   background-color: grey;
+   position: absolute;
+   right: 210px;
+   bottom: 180px;
+}
+
+.d5{
+   width: 8px;
+   border-radius: 50%;
+   height: 8px;
+   background-color: whitesmoke;
+   position: absolute;
+   left: 210px;
+   bottom: 50px; 
+}
+
+.d6{
+   width: 8px;
+   border-radius: 50%;
+   height: 8px;
+   background-color: whitesmoke;
+   position: absolute;
+   right: 210px; 
+   bottom: 50px; 
+
+}
+
+ .text{
+    position: absolute;
+    bottom: 92%;
+    display: flex;
+    color: rgb(242, 221, 238, 0.8);
+ }
+
+ .text .p1{
+    position: relative;
+    right: 405px;
+    font-size: 20px;
+    font-weight: 400;
+    
+ }
+
+ .text .p2{
+    position: relative;
+    left: 400px;
+    bottom: 10px;
+    font-size: 12px;
+    font-weight: 500;
+ }
+
+
+
+
+
+.top{
+    height: 40%;
+    width: 90%;
+    
+    display: flex;
+    justify-content: space-around;
+    
+
+}
+
+.card1{
+    height: 100%;
+    width: 20%;
+    background-color: rgba(123, 101, 146, 0.5);
+
+    
+    
+    padding-top: 20px;
+    border-radius: 25px; 
+}
+
+.img1{
+    height: 150px;
+    width: 165px;
+    border: 1.5px solid whitesmoke;
+    border-radius: 10px;
+    
+    display: flex;
+    align-self: center;
+    justify-self: center;
+}
+
+.content{
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 10px;
+    color: white;
+    font-weight: 200;
+
+}
+
+.content p{
+    font-size: 13px;
+    position: relative;
+    bottom: 6px;
+}
+
+.con1{
+   display: flex;
+   position: relative;
+   bottom: 3px;
+    
+}
+
+.con1 p{
+   font-size: 9px;
+   position: relative;
+   top:0.5px;
+}
+
+button{
+      position: relative;
+      left: 38px;
+      top: 45px;
+      padding: 8px 30px;
+      font-size: 16px;
+      background-color: rgba(123, 101, 146, 0);
+      border: 2px solid rgb(160, 122, 211);
+      border-radius: 20px;
+      color: white;
+  
+   
+    
+
+}
+
+
+.card2{
+    height: 100%;
+    width: 20%;
+    background-color: rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+    
+}
+.card3{
+    height: 100%;
+    width: 20%;
+    background-color: rgba(123, 101, 146, 0.5);
+   padding-top: 20px;
+    border-radius: 25px;
+}
+.card4{
+    height: 100%;
+    width: 20%;
+    background-color:rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+}
+
+.bottom{
+    height: 40%;
+    width: 90%;
+    
+    display: flex;
+    justify-content: space-around;
+}
+
+.card5{
+    height: 100%;
+    width: 20%;
+    background-color:rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+}
+.card6{
+    height: 100%;
+    width: 20%;
+    background-color:rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+}
+.card7{
+    height: 100%;
+    width: 20%;
+    background-color:rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+}
+.card8{
+    height: 100%;
+    width: 20%;
+    background-color:rgba(123, 101, 146, 0.5);
+    padding-top: 20px;
+    border-radius: 25px;
+}
+
+
+
